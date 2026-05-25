@@ -1,0 +1,36 @@
+{
+  "liquidity_min_value_php": 1000000,
+  "max_single_stock_weight": {
+    "large_liquid": "10%",
+    "normal": "5%",
+    "speculative_or_low_liquidity": "2%"
+  },
+  "risk_keywords": [
+    "halt",
+    "suspension",
+    "trading suspension",
+    "default",
+    "going concern",
+    "material uncertainty",
+    "loss",
+    "net loss",
+    "rights offer",
+    "dilution",
+    "debt-to-equity",
+    "regulatory",
+    "penalty"
+  ],
+  "catalyst_keywords": [
+    "dividend",
+    "cash dividends",
+    "quarterly report",
+    "annual report",
+    "earnings",
+    "tender offer",
+    "share buyback",
+    "project",
+    "approval",
+    "merger",
+    "acquisition"
+  ]
+}
